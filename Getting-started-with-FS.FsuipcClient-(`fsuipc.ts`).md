@@ -98,7 +98,9 @@ Say you're making a checklist application - You should only really be checking f
 
 So, when updates are not required - make sure you stop polling
 
-> This functionality is not implemented. See [issue 10](https://github.com/jdngray77/FS.WebRemote/issues/10).
+```typescript
+variableManger.StopVariableGroupPolling(elecPanel);
+```
 
 ### Direct API usage (not recommended)
 
