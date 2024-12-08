@@ -83,7 +83,7 @@ The default polling frequency is 2 seconds, but you can provide your own frequen
 variableManger.StartVariableGroupPolling(elecPanel, 1000);
 ```
 
-As well as listening for updates to this specific group, we can also add a global handler which will react to changes to *any* group - if that's useful for you application.
+As well as listening for updates to this specific group, we can also add a global handler which will react to changes to *any* group - if that's useful for your application.
 
 ```typescript
   // Listen globally for updates
