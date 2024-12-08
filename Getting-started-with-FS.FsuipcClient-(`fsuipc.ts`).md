@@ -60,7 +60,7 @@ let elecPanel: VariableGroup = await variableManger.CreateVariableGroupAsync(
             );
 ```
 
-Note that after creation of the variable group, the data of the variables will be read and accessible via the returned `VariableGroup` object. This object will continue to updated later once we start polling.
+> Note that after creation of the variable group, the variable group will still not contain real data of the variables, until the group is polled. The returned `VariableGroup` object is mutable and will will continue to updated later once we start polling.
 
 We can then add an update handler to the group to listen for these future variable changes
 
