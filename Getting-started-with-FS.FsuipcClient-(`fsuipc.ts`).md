@@ -1,4 +1,6 @@
-> `fsuipc.ts` is a crutial part of this project that facilitates communication with FSUIPC Web Socket Server
+> `fsuipc.ts` is a crutial part of this project that facilitates communication with FSUIPC Web Socket Server.
+
+> This will one day be moved to it's own package.
 
 The FSUIPC client is a web socket client for [FSUIPC Web Socket Server](http://fsuipcwebsockets.paulhenty.com/) for [FSUIPC](https://www.fsuipc.com/) written in [TypeScript](https://www.typescriptlang.org/).
 
