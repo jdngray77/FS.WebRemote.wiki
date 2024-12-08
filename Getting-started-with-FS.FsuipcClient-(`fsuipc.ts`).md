@@ -27,7 +27,8 @@ The shim accepts variable declarations, and for every update interval will rando
 To connect, await `ConnectAsync`, providing the URI to the web socket as displayed in FSUIPC Web Socket Server's interface.
 
 ```typescript
-try {
+try 
+{
 	await fsuipc.ConnectAsync('ws://localhost:2048/fsuipc/');
 } catch (e)
 {
