@@ -93,7 +93,9 @@ As well as listening for updates to this specific group, we can also add a globa
     })
 ```
 
-#### REMEMBER TO TEAR-DOWN!
+----
+
+### REMEMBER TO TEAR-DOWN!
 
 For long living applications, you should really only be polling for variable groups that matter for your current scenario. Eg in FS.WebRemote, we begin polling when a panel is visible to the user, and stop polling when it is no longer visible to them.
 
@@ -116,6 +118,8 @@ When the variable manager is no longer needed, dispose of it. This stops polling
 ```typescript
 variableManger.Dispose();
 ```
+
+----
 
 ### Direct API usage (not recommended)
 
