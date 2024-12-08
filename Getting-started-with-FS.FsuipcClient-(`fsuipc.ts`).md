@@ -20,7 +20,7 @@ Or, in development environments where the simulator is not running, the shim may
   const fsuipc: IFSUIPC = new FSUIPCShim();
 ```
 
-The shim accepts variable declarations, and for every update interval will randomly assign data to the variables to simulate variables constantly changing within the simulator.
+The shim accepts variable declarations, and for every update interval will randomly assign data to the variables to simulate variables constantly changing within the simulator. It's not great, but it'll do.
 
 ### Connect to FSUIPC Web Socket Server
 
