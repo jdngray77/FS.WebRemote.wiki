@@ -105,6 +105,18 @@ So, when updates are not required - make sure you stop polling
 variableManger.StopVariableGroupPolling(elecPanel);
 ```
 
+When the variable group will not be used again at all, remove it.
+
+```typescript
+variableManger.RemoveVariableGroup(elecPanel);
+```
+
+When the variable manager is no longer needed, dispose of it. This stops polling and deletes all groups it manages.
+
+```typescript
+variableManger.Dispose();
+```
+
 ### Direct API usage (not recommended)
 
 Once connected, and if you should wish, the client may be used directly to communicate with the web socket server using it's [API](http://fsuipcwebsockets.paulhenty.com/#cmdabout). **This is not the intended usage for consumers, and places all the responsibility for managing and making the calls onto you, as the consumer!**
