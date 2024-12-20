@@ -143,6 +143,8 @@ In order to handle these responses, we need some way of the `onmessage` event to
 
 Some requests are simple request-response type requests, where they will only return one single response - `about.read`, for example.
 
+For these types of request, we can use a random UUID to identify the request and it's handler.
+
 The client contains a `SendRequest` method which takes a request, and an associated handler.
 
 ```TypeScript
