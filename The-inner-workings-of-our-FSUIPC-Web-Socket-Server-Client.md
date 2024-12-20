@@ -356,3 +356,5 @@ It handles two commands only, `VarsDeclare` and `VarsRead`.
  - The handler for `VarsRead` raises an event which subsequently leads to the manager updating it's knowledge of the variables with the new values the server just provided us.
 
  - The handler for `VarsDeclare` just checks that the request to declare (create) a new variable group was successful, and throws an error if the server rejected the request.
+
+Since there's nothing in this specific implementation of `DynamicResponseHandler` specific to any one group of variables, the `VariableManager` actually re-uses one instance of this class for all variable groups to save a little memory.
