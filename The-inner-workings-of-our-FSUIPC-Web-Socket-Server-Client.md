@@ -135,7 +135,7 @@ Breaking this request down:
  - name : an identifier defined by the client to later identify responses which are associated with this request.
       This value can be any string, what's of note here is that any response from the server will also contain this name property pertaining to the command which caused the response.
 
-Commands generally hold more informations, such as variable definitions, but again - reffer to the web socket api docs for that.
+Requests and responses generally hold more information, such as variable definitions or states, but again - reffer to the web socket api docs for that.
 
 In order to handle these responses, we need some way of the `onmessage` event to find a piece of code associated with the server's message to handle it. We do this using the `name` property, in two different ways.
 
