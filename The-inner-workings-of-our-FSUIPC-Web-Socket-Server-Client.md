@@ -321,3 +321,38 @@ public Handle(response: Response)
     handler!(response);
 }
 ```
+
+## DynamicResponseHanler Example
+The VariableManager, a class which.. manages.. groups of variables.. defines a custom handler for responses relating to a group of variables. 
+
+Right now, it looks like this:
+
+```TypeScript
+class VariableManagerDynamicResponseHandler extends DynamicResponseHandler
+{
+    OnVarRead: ((response: FSUIPCVarsResponse) => any) | null = null;
+
+    constructor()
+    {
+        super();
+
+        super.On(Commands.VarsDeclare, this.HandleVarsDeclare.bind(this))
+        super.On(Commands.VarsRead, this.HandleVarsRead.bind(this))
+    }
+
+    private HandleVarsRead(response: FSUIPCVarsResponse)
+    {
+        this.OnVarRead?.(response);
+    }
+
+    private HandleVarsDeclare(response: FSUIPCResponse)
+    {
+        FSUIPCResponse.AssertSuccess(response, "Failed to create variable group.")
+    }
+}
+```
+
+It handles two commands only, `VarsDeclare` and `VarsRead`. 
+ - The handler for `VarsRead` raises an event which subsequently leads to the manager updating it's knowledge of the variables with the new values the server just provided us.
+
+ - The handler for `VarsDeclare` just checks that the request to declare (create) a new variable group was successful, and throws an error if the server rejected the request.
