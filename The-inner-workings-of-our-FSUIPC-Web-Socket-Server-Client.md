@@ -254,7 +254,7 @@ For example if a `vars.read` request with a polling interval is sent, such a req
 
 The bigger problem here is that responses for different types of commands will all come back with the same `name` property - so we *cannot* identify a unique handler for the response, unlike the `UUID` requests which can be uniquely identified and handled by the randomized `name` property. We instead have to use an aggregate of the `name` property and `command` property to identify an appropriate response handler.
 
-So, we need some kind of group of response handlers associated with the `name` property - i.e relating to `ELEC_PANEL`, then different handlers relating to different types of commands that may be associated with that `name`. (`read`, `delete`, etc.)
+So, we need some kind of group of response handlers associated with the `name` property - i.e relating to `ELEC_PANEL`, and this group needs to contain different handlers relating to different types of commands that may be associated with that `name`. (`read`, `delete`, etc.)
 
 To handle this, we use a different method - `SendNamedRequest`. As this suggests, we send a request with a consumer provided name (i.e `ELEC_PANEL`).
 
