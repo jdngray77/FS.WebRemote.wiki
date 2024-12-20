@@ -242,7 +242,7 @@ let response: Response = await self.SendRequestAsync(new Request(...)); // Consu
 // Handle Response here.
 ```
 
-## Multi-Response messages
+## Method B : Multi-Response messages
 
 Some requests are a bit more tricky in that they cannot be randomly assigned a UUID. These types of requests must use a known name, and all future requests must also use the same name. The main case here is requests for variable groups. These messages *must* all be identified by the name of the variable group (i.e `ELEC_PANEL`). 
 
